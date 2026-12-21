@@ -5,4 +5,4 @@ git fetch --all && git reset --hard main && git pull
 chmod +x redeploy_pihole.sh
 
 ## redeploy
-helm upgrade minecraft -f pihole.yaml mojo2600/pihole
+helm upgrade pihole -f pihole.yaml mojo2600/pihole
