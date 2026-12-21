@@ -6,14 +6,14 @@ serviceWeb:
   annotations:
     metallb.universe.tf/loadBalancerIPs: 192.168.1.193
     metallb.universe.tf/allow-shared-ip: pihole-svc
-  loadbalancerIP: 192.168.1.193
+  loadBalancerIP: 192.168.1.193
 
 serviceDns:
   type: LoadBalancer
   annotations:
     metallb.universe.tf/loadBalancerIPs: 192.168.1.193
     metallb.universe.tf/allow-shared-ip: pihole-svc
-  loadbalancerIP: 192.168.1.193
+  loadBalancerIP: 192.168.1.193
 
 podDnsConfig:
   enabled: true
