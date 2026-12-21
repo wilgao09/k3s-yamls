@@ -1,0 +1,22 @@
+persistentVolumeClaim:
+  enabled: true
+
+serviceWeb:
+  type: LoadBalancer
+  annotations:
+    metallb.universe.tf/loadBalancerIPs: 192.168.178.252
+    metallb.universe.tf/allow-shared-ip: pihole-svc
+
+serviceDns:
+  type: LoadBalancer
+  annotations:
+    metallb.universe.tf/loadBalancerIPs: 192.168.178.252
+    metallb.universe.tf/allow-shared-ip: pihole-svc
+
+podDnsConfig:
+  enabled: true
+  policy: "None"
+  nameservers:
+  - 127.0.0.1
+  - 1.1.1.1
+  - 8.8.8.8
